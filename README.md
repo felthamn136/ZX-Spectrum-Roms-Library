@@ -12,7 +12,7 @@ A special thank you to the Spectrum For Everyone community for the work involved
 
 Their ROM repository has been an invaluable resource during the development of this project.
 
-Original repository: https://github.com/felthamn136/zx-roms/tree/main
+Original repository: https://github.com/spectrumforeveryone/zx-roms
 
 Full credit for assembling and maintaining the ROM collection belongs to its contributors. The ROM images themselves remain subject to the rights of their respective copyright holders.
 
