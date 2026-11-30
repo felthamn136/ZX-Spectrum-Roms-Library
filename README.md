@@ -1,4 +1,11 @@
-# ROM Collection Credit
+ZX ROM Collection
+This repository is a fork of the Spectrum For Everyone ZX ROMs project.
+
+I created this fork primarily as a resource for my own Sinclair emulator projects, while retaining the excellent organisation and preservation work carried out by the original project's contributors.
+
+The intention is not to replace or take credit for the original collection, but to maintain a version that supports my own development, testing and experimentation with Sinclair computer emulation.
+
+## ROM Collection Credit
 
 A special thank you to the Spectrum For Everyone community for the work involved in collecting, organising and preserving Sinclair ROM images.
 
