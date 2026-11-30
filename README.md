@@ -1,10 +1,12 @@
-# Spectrum For Everyone ROM repository
+ROM Collection Credit
+A special thank you to the Spectrum For Everyone community for the work involved in collecting, organising and preserving Sinclair ROM images.
 
-Welcome to our collection of ROMs for Sinclair computers and their clones & descendants.
+Their ROM repository has been an invaluable resource during the development of this project.
 
-If you would like to add a ROM, submit a correction or ask us to take something down, please contact us at admin@spectrumforeveryone.com
+Original repository:
+Spectrum For Everyone – ZX ROMs
 
-Visit our website at [https://spectrumforeveryone.com](https://spectrumforeveryone.com) or our Facebook Group at [https://www.facebook.com/groups/spectrumforeveryone](https://www.facebook.com/groups/spectrumforeveryone)
+Full credit for assembling and maintaining the ROM collection belongs to its contributors. The ROM images themselves remain subject to the rights of their respective copyright holders.
 
 ## Repository layout
 
