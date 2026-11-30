@@ -1,11 +1,10 @@
-### ROM Collection Credit
+# ROM Collection Credit
 
 A special thank you to the Spectrum For Everyone community for the work involved in collecting, organising and preserving Sinclair ROM images.
 
 Their ROM repository has been an invaluable resource during the development of this project.
 
 Original repository: https://github.com/felthamn136/zx-roms/tree/main
-Spectrum For Everyone – ZX ROMs
 
 Full credit for assembling and maintaining the ROM collection belongs to its contributors. The ROM images themselves remain subject to the rights of their respective copyright holders.
 
