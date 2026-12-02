@@ -2,6 +2,7 @@ Sinclair ZX Spectrum 16/48K ROM
 
 ===
 
+Upstream attribution (not independently verified):
 Copyright 1982 Amstrad Plc
 
 ===
@@ -37,4 +38,5 @@ spec48-arabic-v31.rom
 Arabic localisation of the Spectrum ROM. Version 3.1
 
 
+Upstream statement (permission for each image has not been independently verified):
 These ROMs are copyright of Amstrad and their owners, and are used with kind permission.

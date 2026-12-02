@@ -6,6 +6,11 @@ The ZX Spectrum ROM images contained in this repository are copyrighted material
 
 Amstrad historically granted permission for emulator writers to redistribute images of its copyrighted Spectrum code, provided that the copyright messages are not altered. Amstrad retained copyright in that material.
 
+The applicability of that statement to each image in this repository has not
+been established. In particular, variants may contain material from other
+rights holders, and preservation of original copyright messages has not been
+independently verified. See [ROM_PROVENANCE.md](ROM_PROVENANCE.md).
+
 ### Amstrad Acknowledgement
 
 > "Amstrad have kindly given their permission for the redistribution of their copyrighted material but retain that copyright."
@@ -34,4 +39,4 @@ The acknowledgement and distribution information above are based on the preserve
 
 [Amstrad ROM permissions - preserved by World of Spectrum](https://worldofspectrum.net/app/themes/wosc-classic/static/legacy/amstrad-roms.txt)
 
-This file documents the historical basis on which the relevant ROM material is redistributed. It is not intended to create new rights or permissions beyond those granted by the relevant copyright holders.
+This file documents historical evidence, not confirmation of permission for any particular image. It is not intended to create new rights or permissions beyond those granted by the relevant copyright holders.

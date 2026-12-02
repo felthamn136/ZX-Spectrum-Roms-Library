@@ -29,9 +29,9 @@ ZX80, ZX81 and peripheral ROM images contained in the upstream collection are in
 
 The ZX Spectrum ROM images contained in this repository are copyrighted material and are not owned by the maintainer of this repository.
 
-Amstrad historically granted permission for its copyrighted Sinclair ZX Spectrum ROM images to be redistributed for use with emulators while retaining copyright in that material.
+In a historical statement, Amstrad permitted emulator writers to redistribute images of its copyrighted code while retaining copyright in that material.
 
-In accordance with that permission, original copyright messages within the ROM material should not be altered.
+The statement requires that copyright messages not be altered. Its applicability to each image in this collection and the preservation of its original messages have not been independently established.
 
 This repository does not claim ownership of the ZX Spectrum ROM images. No licence applied to original material created for this repository should be interpreted as transferring ownership of, or relicensing, the ROM images themselves.
 
@@ -47,7 +47,7 @@ The ROM images in this repository are third-party copyrighted works. Copyright a
 
 Where the original Spectrum For Everyone repository provides copyright, authorship, acknowledgement or usage information for a ROM, that information should be retained alongside the relevant material.
 
-See `THIRD_PARTY_NOTICES.md` for additional attribution and provenance information where applicable.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and [ROM_PROVENANCE.md](ROM_PROVENANCE.md) for the image inventory and outstanding rights questions.
 
 ## Repository Layout
 

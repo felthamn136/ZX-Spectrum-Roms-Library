@@ -2,6 +2,7 @@ Sinclair ZX Spectrum +2 ROM
 
 ===
 
+Upstream attribution (not independently verified):
 Copyright 1986 Amstrad Plc
 
 ===
@@ -20,9 +21,10 @@ plus2esp.rom:
 
 Spanish localisation of the UK Plus 2 ROM.
 
-plus2fra.com:
+plus2fra.rom:
 
 French localisation of the UK Plus 2 ROM.
 
 
+Upstream statement (permission for each image has not been independently verified):
 These ROMs are copyright of Amstrad and their owners, and are used with kind permission.

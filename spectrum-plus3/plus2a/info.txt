@@ -2,6 +2,7 @@ Sinclair ZX Spectrum +2A/B ROM
 
 ===
 
+Upstream attribution (not independently verified):
 Copyright 1987 Amstrad Plc
 
 ===
@@ -22,4 +23,5 @@ plus2aesp.rom:
 Spahish localisation of the Plus 2A v4.1 ROM.
 
 
+Upstream statement (permission for each image has not been independently verified):
 These ROMs are copyright of Amstrad and their owners, and are used with kind permission.
